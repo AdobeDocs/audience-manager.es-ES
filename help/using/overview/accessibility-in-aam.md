@@ -34,7 +34,7 @@ ht-degree: 0%
 
 La accesibilidad se refiere a una serie de características que hacen que un producto de software sea utilizable, con el menor esfuerzo posible de los usuarios con varias discapacidades, como visual, auditiva, cognitiva, motora o de otro tipo.
 
-Adobe es líder del sector en accesibilidad y admite la creación de experiencias web destacadas al animar a los desarrolladores a producir contenido enriquecido y atractivo accesible para todos los usuarios. Para obtener más información acerca del compromiso de Adobe con la accesibilidad, consulte [Accesibilidad de Adobe](https://www.adobe.com/accessibility.html).
+Adobe es líder del sector en accesibilidad y admite la creación de experiencias web destacadas al animar a los desarrolladores a producir contenido enriquecido y atractivo accesible para todos los usuarios. Para obtener más información acerca del compromiso de Adobe con la accesibilidad, consulte [Accesibilidad de Adobe](https://www.adobe.com/es/accessibility.html).
 
 Las funciones de accesibilidad más comunes que se encuentran en los productos de software son: navegación mediante el teclado, estructura semántica, suficiente contraste entre elementos en primer plano y elementos en segundo plano, soporte tecnológico de asistencia, etiquetas de elementos claras, etc.
 
