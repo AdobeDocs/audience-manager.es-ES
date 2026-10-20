@@ -37,7 +37,7 @@ Audience Manager proporciona kits de desarrollo de software ([!DNL SDK]s) para [
 
 >[!IMPORTANT]
 >
->En septiembre de 2018, publicamos una nueva versión principal de SDK. Estos nuevos SDK Mobile de la Adobe Experience Platform se pueden configurar a través de [Experience Platform Launch](https://www.adobe.com/experience-platform/launch.html).
+>En septiembre de 2018, publicamos una nueva versión principal de SDK. Estos nuevos SDK Mobile de la Adobe Experience Platform se pueden configurar a través de [Experience Platform Launch](https://www.adobe.com/es/experience-platform/launch.html).
 
 * Para empezar, vaya a [Launch](https://launch.adobe.com/).
 * Para ver el contenido de los repositorios de Experience Platform SDK, ve a [Github: SDK de Adobe Experience Platform](https://github.com/Adobe-Marketing-Cloud/acp-sdks).

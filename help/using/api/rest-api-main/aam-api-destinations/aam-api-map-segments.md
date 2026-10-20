@@ -52,7 +52,7 @@ Todos los valores de solicitud son obligatorios a menos que se indique lo contra
 {
    "sid":87723,
    "traitType":"SEGMENT",
-   "url":"https://adobe.com",
+   "url":"https://adobe.com/es",
    "startDate":"2012-07-04"
 }
 ```
@@ -76,7 +76,7 @@ Todos los valores de solicitud son obligatorios a menos que se indique lo contra
    "startDate":"2012-07-03",
    "endDate":null,
    "priority":null,
-   "url":"https://adobe.com",
+   "url":"https://adobe.com/es",
    "secureUrl":null,
    "tagCode":null,
    "secureTagCode":null,
@@ -342,7 +342,7 @@ Todos los valores de solicitud son obligatorios a menos que se indique lo contra
 {
    "sid": 105123,
    "traitType":"SEGMENT",
-   "url":"https://adobe.com",
+   "url":"https://adobe.com/es",
    "startDate":"2012-11-20"
 },
 {
@@ -376,7 +376,7 @@ Una respuesta correcta devuelve la matriz de asignaciones creadas.
         "startDate": "2012-11-19",
         "endDate": null,
         "priority": null,
-        "url": "https://adobe.com",
+        "url": "https://adobe.com/es",
         "secureUrl": null,
         "tagCode": null,
         "secureTagCode": null,
@@ -426,7 +426,7 @@ Cree varias asignaciones de destino en una matriz. Todos los valores de solicitu
 {
    "sid": 105123,
    "traitType":"SEGMENT",
-   "url":"https://adobe.com",
+   "url":"https://adobe.com/es",
    "startDate":"2012-11-20"
 },
 {
@@ -460,7 +460,7 @@ Devuelve una matriz de asignaciones creadas.
         "startDate": "2012-11-19",
         "endDate": null,
         "priority": null,
-        "url": "https://adobe.com",
+        "url": "https://adobe.com/es",
         "secureUrl": null,
         "tagCode": null,
         "secureTagCode": null,
@@ -559,7 +559,7 @@ Todos los valores de solicitud son obligatorios a menos que se indique lo contra
 {
    "sid": 105123,
    "traitType":"SEGMENT",
-   "url":"https://adobe.com",
+   "url":"https://adobe.com/es",
    "startDate":"2012-11-20"
 }
 ```
